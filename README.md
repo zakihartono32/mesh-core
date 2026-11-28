@@ -1,2 +1,5 @@
 # mesh-core
-Lightweight Julia utilities and helpers (mesh-core)
+
+Lightweight `Julia` utilities maintained by @zakihartono32.
+
+- Focus: Windows tooling and the occasional batch script.
